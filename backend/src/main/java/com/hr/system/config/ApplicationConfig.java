@@ -1,5 +1,6 @@
 package com.hr.system.config;
-
+//dsgsgh
+//jdvjvhjsf
 import com.hr.system.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
@@ -18,6 +19,8 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 public class ApplicationConfig {
 
     private final UserRepository repository;
+    System.out.println("sagar");
+    
 
     @Bean
     public UserDetailsService userDetailsService() {
